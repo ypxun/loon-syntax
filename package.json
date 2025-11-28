@@ -1,0 +1,36 @@
+{
+  "name": "loon-syntax",
+  "displayName": "Loon Configuration Language Support",
+  "description": "Loon configuration files",
+  "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ypxun/loon-syntax"
+  },
+  "engines": {
+    "vscode": "^1.106.3"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets",
+    "Formatters"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [{
+      "id": "loon",
+      "aliases": ["Loon", "loon"],
+      "extensions": [".conf",".lcf"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "loon",
+      "scopeName": "source.loon",
+      "path": "./syntaxes/loon.tmLanguage.json"
+    }],
+    "snippets": [{
+      "language": "loon",
+      "path": "./snippets/loon.json"
+    }]
+  }
+}
